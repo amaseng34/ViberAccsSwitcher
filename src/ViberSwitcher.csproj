@@ -10,6 +10,12 @@
     <AssemblyTitle>Viber Switcher</AssemblyTitle>
     <Product>Viber Switcher</Product>
     <Version>1.0.0</Version>
+    <Copyright>Copyright (c) 2026 amaseng34</Copyright>
+    <Description>Switch between multiple Viber Desktop accounts</Description>
+    <!-- no PDB and no local build paths embedded in the exe -->
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=.</PathMap>
     <GenerateAppConfig>false</GenerateAppConfig>
     <ApplicationIcon Condition="Exists('app.ico')">app.ico</ApplicationIcon>
   </PropertyGroup>

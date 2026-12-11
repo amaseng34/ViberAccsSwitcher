@@ -98,6 +98,10 @@ dotnet build -c Release
 
 Output: `src\bin\Release\net48\ViberSwitcher.exe`.
 
+## License
+
+[MIT](LICENSE)
+
 ## Disclaimer
 
 This is an unofficial tool and is not affiliated with Rakuten Viber. "Viber" is a trademark of its respective owner. Use at your own risk; keeping a backup of the profiles folder is recommended.
